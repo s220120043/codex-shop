@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>栖味餐厅 | 城市里的当季餐桌</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="栖味餐厅首页">
+        <span class="brand-mark">Q</span>
+        <span>栖味餐厅</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#menu">菜单</a>
+        <a href="#story">理念</a>
+        <a href="#reservation">预订</a>
+        <a href="#contact">到店</a>
+      </nav>
+      <a class="header-action" href="#reservation">订位</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1800&q=85"
+          alt="温暖灯光下的餐厅餐桌与摆盘"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Seasonal dining · Chengdu</p>
+          <h1 id="hero-title">栖味餐厅</h1>
+          <p class="hero-copy">
+            用当季食材、开放式厨房和松弛的服务节奏，呈现一顿适合相聚的城市晚餐。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reservation">预订今晚</a>
+            <a class="button ghost" href="#menu">查看菜单</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="今日推荐">
+          <span>今日推荐</span>
+          <strong>炭烤和牛 · 柚子胡椒汁</strong>
+          <small>18:00 起供应 · 限量 24 份</small>
+        </aside>
+      </section>
+
+      <section class="quick-info" aria-label="餐厅摘要">
+        <div>
+          <span>营业时间</span>
+          <strong>11:30-22:30</strong>
+        </div>
+        <div>
+          <span>人均</span>
+          <strong>¥188</strong>
+        </div>
+        <div>
+          <span>风味</span>
+          <strong>当代川味 · 欧陆小酒馆</strong>
+        </div>
+        <div>
+          <span>地址</span>
+          <strong>成都锦江区梧桐街 18 号</strong>
+        </div>
+      </section>
+
+      <section class="section split" id="story">
+        <div class="section-copy">
+          <p class="eyebrow">Our table</p>
+          <h2>从清晨市场到晚餐灯光，每一步都为“好好吃饭”服务。</h2>
+          <p>
+            栖味把本地鲜蔬、发酵风味和细致火候放在同一张餐桌上。午间轻盈，夜晚更适合慢饮；无论是两人约会还是朋友小聚，都能在这里找到舒服的位置。
+          </p>
+        </div>
+        <div class="photo-grid" aria-label="餐厅氛围图片">
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85"
+            alt="餐桌上的多道菜肴"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+            alt="餐厅室内座位区"
+          />
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">Signature menu</p>
+          <h2 id="menu-title">招牌菜单</h2>
+        </div>
+        <div class="menu-tabs" role="tablist" aria-label="菜单分类">
+          <button class="tab active" type="button" data-menu-tab="dinner">晚餐</button>
+          <button class="tab" type="button" data-menu-tab="lunch">午餐</button>
+          <button class="tab" type="button" data-menu-tab="drinks">酒饮</button>
+        </div>
+        <div class="menu-list" data-menu-list></div>
+      </section>
+
+      <section class="section reservation-band" id="reservation" aria-labelledby="reservation-title">
+        <div class="reservation-copy">
+          <p class="eyebrow">Reservation</p>
+          <h2 id="reservation-title">留一个靠窗的位置</h2>
+          <p>填写偏好的时间和人数，我们会在 30 分钟内确认。6 人以上聚餐可备注包间或定制菜单需求。</p>
+        </div>
+        <form class="booking-form">
+          <label>
+            <span>日期</span>
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            <span>时间</span>
+            <select name="time" required>
+              <option>18:00</option>
+              <option>18:30</option>
+              <option>19:00</option>
+              <option>19:30</option>
+              <option>20:00</option>
+            </select>
+          </label>
+          <label>
+            <span>人数</span>
+            <input type="number" name="party" min="1" max="12" value="2" required />
+          </label>
+          <label>
+            <span>称呼</span>
+            <input type="text" name="name" placeholder="请输入姓名" required />
+          </label>
+          <label class="wide">
+            <span>联系方式</span>
+            <input type="tel" name="phone" placeholder="手机号" required />
+          </label>
+          <button class="button primary wide" type="submit">提交预订</button>
+          <p class="form-note" data-form-note aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section reviews" aria-labelledby="reviews-title">
+        <div class="section-heading">
+          <p class="eyebrow">Guests say</p>
+          <h2 id="reviews-title">最近的餐桌反馈</h2>
+        </div>
+        <div class="review-list">
+          <article>
+            <strong>“菜品有记忆点，服务不过度打扰。”</strong>
+            <p>柚子胡椒汁很亮，甜品的花椒冰淇淋也很惊喜。</p>
+            <span>林女士 · 周五晚餐</span>
+          </article>
+          <article>
+            <strong>“适合认真吃饭，也适合轻松聊天。”</strong>
+            <p>灯光、音乐和上菜节奏都刚好，朋友聚会很省心。</p>
+            <span>Chen · 生日小聚</span>
+          </article>
+          <article>
+            <strong>“午餐套餐效率很高。”</strong>
+            <p>45 分钟内吃完不匆忙，主菜和汤都很稳。</p>
+            <span>周先生 · 工作日午餐</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark">Q</span>
+          <span>栖味餐厅</span>
+        </a>
+        <p>成都锦江区梧桐街 18 号 · 028-8899-1024</p>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">菜单</a>
+        <a href="#reservation">预订</a>
+        <a href="mailto:hello@qiwei.example">hello@qiwei.example</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
